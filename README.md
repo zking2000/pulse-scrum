@@ -2,6 +2,14 @@
 
 A sleek, keyboard-first Scrum & task management workspace designed to replace bloated Jira workflows. Built with React, TypeScript, Vite, and Tailwind CSS.
 
+## UI Preview
+
+### Active Sprint Kanban Board
+![Pulse Active Sprint Board](docs/screenshots/sprint-board.jpg)
+
+### Slide-Over Task Detail Drawer
+![Pulse Slide-Over Task Detail Drawer](docs/screenshots/task-drawer.jpg)
+
 ## Highlights
 
 - **Zero-reload Slide-Over Detail Drawer**: Edit title, description, status, priority, story points, subtasks, and comments without leaving the Sprint board.
